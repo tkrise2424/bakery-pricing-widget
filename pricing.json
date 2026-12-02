@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "property": "901 S 15th St.",
   "floors": {
     "1": [
@@ -41,7 +41,7 @@
       },
       {
         "unit": "Unit 125",
-        "status": "Not Available",
+        "status": "Available",
         "floor": 1,
         "sq_ft": 880,
         "per_sq_ft": null,
