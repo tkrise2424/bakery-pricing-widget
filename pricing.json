@@ -252,10 +252,10 @@
         "unit": "Unit 290",
         "status": "Not Available",
         "floor": 2,
-        "sq_ft": 8360,
+        "sq_ft": 10120,
         "per_sq_ft": null,
-        "monthly": 4525,
-        "total_monthly": 4525
+        "monthly": 4225,
+        "total_monthly": 4225
       }
     ],
     "3": [
@@ -270,12 +270,12 @@
       },
       {
         "unit": "Unit 310",
-        "status": "Available",
+        "status": "Not Available",
         "floor": 3,
         "sq_ft": 660,
         "per_sq_ft": null,
-        "monthly": 650,
-        "total_monthly": 650
+        "monthly": 625,
+        "total_monthly": 625
       },
       {
         "unit": "Unit 315",
@@ -288,7 +288,7 @@
       },
       {
         "unit": "Unit 318",
-        "status": "Not Available",
+        "status": "Available",
         "floor": 3,
         "sq_ft": 440,
         "per_sq_ft": null,
@@ -303,15 +303,6 @@
         "per_sq_ft": null,
         "monthly": 800,
         "total_monthly": 800
-      },
-      {
-        "unit": "Unit 321",
-        "status": "Not Available",
-        "floor": 3,
-        "sq_ft": null,
-        "per_sq_ft": null,
-        "monthly": null,
-        "total_monthly": null
       },
       {
         "unit": "Unit 322",
@@ -337,30 +328,30 @@
         "floor": 3,
         "sq_ft": 310,
         "per_sq_ft": null,
-        "monthly": 325,
-        "total_monthly": 325
+        "monthly": 150,
+        "total_monthly": 150
       },
       {
         "unit": "Unit 327",
-        "status": "Available",
+        "status": "Not Available",
         "floor": 3,
-        "sq_ft": 420,
+        "sq_ft": 350,
         "per_sq_ft": null,
-        "monthly": 450,
-        "total_monthly": 450
+        "monthly": 275,
+        "total_monthly": 275
       },
       {
         "unit": "Unit 330",
         "status": "Not Available",
         "floor": 3,
-        "sq_ft": 440,
+        "sq_ft": 1320,
         "per_sq_ft": null,
-        "monthly": 450,
-        "total_monthly": 450
+        "monthly": 100,
+        "total_monthly": 100
       },
       {
         "unit": "Unit 335",
-        "status": "Available",
+        "status": "Not Available",
         "floor": 3,
         "sq_ft": 550,
         "per_sq_ft": null,
@@ -461,23 +452,14 @@
         "unit": "Unit 374",
         "status": "Available",
         "floor": 3,
-        "sq_ft": 220,
+        "sq_ft": 350,
         "per_sq_ft": null,
-        "monthly": 375,
-        "total_monthly": 375
-      },
-      {
-        "unit": "Unit 375",
-        "status": "Available",
-        "floor": 3,
-        "sq_ft": 220,
-        "per_sq_ft": null,
-        "monthly": 375,
-        "total_monthly": 375
+        "monthly": 225,
+        "total_monthly": 225
       },
       {
         "unit": "Unit 376",
-        "status": "Available",
+        "status": "Not Available",
         "floor": 3,
         "sq_ft": 220,
         "per_sq_ft": null,
